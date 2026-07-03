@@ -1,0 +1,12 @@
+{
+  "name": "com.aicend.localai.native",
+  "version": "1.0.0",
+  "displayName": "LocalAI Native Libraries",
+  "description": "Pre-built llama.cpp native binaries for LocalAI — Windows x86_64 (CPU, CUDA, Vulkan) and macOS ARM64 (Metal). Installed automatically as a dependency of the LocalAI package.",
+  "unity": "2021.3",
+  "author": {
+    "name": "AIcend",
+    "email": "Matt@aicend.co.uk",
+    "url": "https://github.com/Matt-AIcend"
+  }
+}

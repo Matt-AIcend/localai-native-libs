@@ -1,0 +1,3 @@
+# Treat native binaries as binary — no line-ending conversion
+*.dll binary
+*.dylib binary
